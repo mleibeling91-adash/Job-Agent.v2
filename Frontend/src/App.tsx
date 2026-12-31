@@ -118,7 +118,7 @@ function App() {
     <main className="app-shell">
       <header className="hero">
         <span className="hero-badge">AI Career Copilot</span>
-        <h1>Job-Agent</h1>
+        <h1>Job-Agent.v2</h1>
         <p>
           Profil & Stellenanzeige einfügen – und in Sekunden Fit-Score,
           Stärken, Lücken, Interview-Fragen und Anschreiben bekommen.
